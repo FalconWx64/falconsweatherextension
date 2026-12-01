@@ -10,7 +10,8 @@ Falcon's Weather Extension does not collect, store, track, share, or sell any pe
 3. External Network Requests (NOAA / NWS / SPC)
 To display current convective outlooks and weather radar imagery, the Extension makes direct requests to public U.S. government servers operated by the National Oceanic and Atmospheric Administration (NOAA), including:
 
-spc.noaa.gov (Storm Prediction Center)
+spc.noaa.gov (Storm Prediction Center) 
+
 weather.gov (National Weather Service)
 
 When your browser fetches these images and data feeds, your IP address and standard browser request headers are transmitted directly to NOAA's servers, just as they would be if you visited those websites directly. Falcon's Weather Extension does not intercept, log, or store this information. For more details on how NOAA handles web traffic, please review the NOAA Privacy Policy.
